@@ -397,6 +397,7 @@ const ROUTE_ACCESS: RouteAccessRule[] = [
   { path: "/contracts/create", permission: ["contract.create"] },
   { path: "/contracts/register", permission: ["contract.view", "contract.view_all", "contract.audit_view"] },
   { path: "/contracts", permission: ["contract.view", "contract.view_all", "contract.audit_view"] },
+  { path: "/procurement/translation/settings", permission: ["language.settings.view", "language.settings.manage"] },
   { path: "/procurement/settings/po-templates", permission: ["procurement.admin"] },
   { path: "/procurement/settings/numbering", permission: ["procurement.admin", "procurement.sequence.manage"] },
   { path: "/procurement/settings", permission: ["procurement.admin"] },

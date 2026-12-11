@@ -1,0 +1,81 @@
+﻿term_id,domain,en,fr,pt,fr_status,pt_status,usage_note,en_source_reference,fr_evidence,pt_evidence,fr_approved_by,pt_approved_by,revision
+MTR-0001,Institution and governance,SADC Parliamentary Forum,Forum parlementaire de la SADC,Fórum Parlamentar da SADC,Draft,Draft,Use institutional full name; verify official capitalisation.,"Constitution, title",,,,,1
+MTR-0002,Institution and governance,Southern African Development Community,Communauté de développement de l’Afrique australe,Comunidade de Desenvolvimento da África Austral,Draft,Draft,Verify official institutional spelling.,"Constitution, Article 1",,,,,1
+MTR-0003,Institution and governance,Plenary Assembly,Assemblée plénière,Assembleia Plenária,Draft,Draft,,"Constitution, Article 11",,,,,1
+MTR-0004,Institution and governance,Executive Committee,Comité exécutif,Comité Executivo,Draft,Draft,,"Constitution, Article 12",,,,,1
+MTR-0005,Institution and governance,Secretariat,Secrétariat,Secretariado,Draft,Draft,,"Constitution, Article 14",,,,,1
+MTR-0006,Institution and governance,Secretary General,Secrétaire général,Secretário-Geral,Draft,Draft,Adapt grammatical gender in context; confirm house style.,"Constitution, Article 14",,,,,1
+MTR-0007,Institution and governance,President,Président,Presidente,Draft,Draft,Office of the Forum; adapt gender where appropriate.,"Constitution, Article 11",,,,,1
+MTR-0008,Institution and governance,Vice-President,Vice-président,Vice-Presidente,Draft,Draft,,"Constitution, Article 11",,,,,1
+MTR-0009,Institution and governance,Treasurer,Trésorier,Tesoureiro,Draft,Draft,,"Constitution, Article 12",,,,,1
+MTR-0010,Institution and governance,Member Parliament,Parlement membre,Parlamento Membro,Draft,Draft,Distinguish from Member State.,"Constitution, Article 1",,,,,1
+MTR-0011,Institution and governance,Member State,État membre,Estado-Membro,Draft,Draft,,"Constitution, Article 1",,,,,1
+MTR-0012,Institution and governance,Standing Committee,Commission permanente,Comissão Permanente,Draft,Draft,,"Constitution, Article 15",,,,,1
+MTR-0013,Institution and governance,Parliamentary Business Sub-Committee,Sous-comité des affaires parlementaires,Subcomité dos Assuntos Parlamentares,Draft,Draft,Verify official body name.,"Constitution, Article 1",,,,,1
+MTR-0014,Institution and governance,Finance Sub-Committee,Sous-comité des finances,Subcomité de Finanças,Draft,Draft,Verify official body name.,"Constitution, Article 12",,,,,1
+MTR-0015,Institution and governance,Regional Women’s Parliamentary Caucus,Caucus parlementaire régional des femmes,Fórum Parlamentar Regional das Mulheres,Draft,Draft,Verify official name and acronym in each language.,"Constitution, Article 16",,,,,1
+MTR-0016,Institution and governance,Regional Parliamentary Model Laws Oversight Committee,Comité parlementaire régional de suivi des lois types,Comité Parlamentar Regional de Supervisão das Leis Modelo,Draft,Draft,Verify official name and acronym in each language.,"Constitution, Article 17",,,,,1
+MTR-0017,Institution and governance,Committee of Clerks of Member Parliaments,Comité des secrétaires généraux des parlements membres,Comité dos Secretários-Gerais dos Parlamentos Membros,Draft,Draft,Verify institutional equivalent of Clerk.,"Constitution, Article 18",,,,,1
+MTR-0018,Institution and governance,Presiding Officer,Président de séance,Presidente,Draft,Draft,Context-dependent; verify whether referring to Speaker or presiding officer of a national parliament.,"Constitution, Article 1",,,,,1
+MTR-0019,Institution and governance,Representative,Représentant,Representante,Draft,Draft,,"Constitution, Article 1",,,,,1
+MTR-0020,Institution and governance,Proxy,Mandataire,Representante por procuração,Draft,Draft,Legal/procedural sense; verify approved terminology.,"Constitution, Article 1",,,,,1
+MTR-0021,Institution and governance,Head of Delegation,Chef de délégation,Chefe de Delegação,Draft,Draft,,Proposed operational term,,,,,1
+MTR-0022,Institution and governance,Speaker of Parliament,Président du Parlement,Presidente do Parlamento,Draft,Draft,Use exact official title of national institution.,Proposed operational term,,,,,1
+MTR-0023,Institution and governance,Honourable,Honorable,Honorável,Draft,Draft,Confirm house style and title abbreviations.,Proposed operational term,,,,,1
+MTR-0024,Institution and governance,His Excellency / Her Excellency,Son Excellence,Sua Excelência,Draft,Draft,Use protocol-approved titles.,Proposed operational term,,,,,1
+MTR-0025,Parliamentary procedure,Order Paper,Ordre du jour,Ordem do Dia,Draft,Draft,Official parliamentary agenda; verify distinction from meeting agenda.,"Constitution, Article 1",,,,,1
+MTR-0026,Parliamentary procedure,Session,Session,Sessão,Draft,Draft,,"Constitution, Article 1",,,,,1
+MTR-0027,Parliamentary procedure,Sitting,Séance,Reunião plenária,Draft,Draft,Verify distinction between session and sitting.,"Constitution, Article 1",,,,,1
+MTR-0028,Parliamentary procedure,Quorum,Quorum,Quórum,Draft,Draft,,"Constitution, Article 19",,,,,1
+MTR-0029,Parliamentary procedure,Simple Majority,Majorité simple,Maioria simples,Draft,Draft,,"Constitution, Article 1",,,,,1
+MTR-0030,Parliamentary procedure,Casting Vote,Voix prépondérante,Voto de qualidade,Draft,Draft,,"Constitution, Article 12",,,,,1
+MTR-0031,Parliamentary procedure,Motion,Motion,Moção,Draft,Draft,,"Rules of Procedure, Rule 26",,,,,1
+MTR-0032,Parliamentary procedure,Amendment,Amendement,Emenda,Draft,Draft,,"Rules of Procedure, Rule 28",,,,,1
+MTR-0033,Parliamentary procedure,Resolution,Résolution,Resolução,Draft,Draft,,"Rules of Procedure, Rule 6",,,,,1
+MTR-0034,Parliamentary procedure,Secret ballot,Scrutin secret,Escrutínio secreto,Draft,Draft,,"Rules of Procedure, Rule 9",,,,,1
+MTR-0035,Parliamentary procedure,Point of order,Rappel au règlement,Questão de ordem,Draft,Draft,,Proposed operational term,,,,,1
+MTR-0036,Parliamentary procedure,Minutes,Procès-verbal,Acta,Draft,Draft,Confirm official Portuguese orthographic convention.,"Rules of Procedure, Rule 20E",,,,,1
+MTR-0037,Parliamentary procedure,Communiqué,Communiqué,Comunicado,Draft,Draft,,Proposed operational term,,,,,1
+MTR-0038,Parliamentary procedure,Agenda,Ordre du jour,Agenda,Draft,Draft,Distinguish from formal Order Paper where applicable.,"Rules of Procedure, Rule 20E",,,,,1
+MTR-0039,Parliamentary procedure,Hansard,Compte rendu intégral des débats,Diário dos Debates,Draft,Draft,Confirm official institutional label.,"Rules of Procedure, Rule 36",,,,,1
+MTR-0040,Legal and policy,Constitution,Constitution,Constituição,Draft,Draft,,"Constitution, title",,,,,1
+MTR-0041,Legal and policy,Rules of Procedure,Règlement intérieur,Regimento,Draft,Draft,Verify official title; do not assume equivalence to national rules.,"Rules of Procedure, title",,,,,1
+MTR-0042,Legal and policy,Model Law,Loi type,Lei Modelo,Draft,Draft,,"Constitution, Article 17",,,,,1
+MTR-0043,Legal and policy,Domestication,Transposition en droit interne,Incorporação no direito interno,Draft,Draft,Legal sense; confirm preferred institutional wording.,"Constitution, Article 6",,,,,1
+MTR-0044,Legal and policy,Ratification,Ratification,Ratificação,Draft,Draft,,"Constitution, Article 6",,,,,1
+MTR-0045,Legal and policy,Harmonisation,Harmonisation,Harmonização,Draft,Draft,,"Constitution, Article 6",,,,,1
+MTR-0046,Legal and policy,Protocol,Protocole,Protocolo,Draft,Draft,,"Constitution, Article 6",,,,,1
+MTR-0047,Legal and policy,Treaty,Traité,Tratado,Draft,Draft,,"Constitution, Article 3",,,,,1
+MTR-0048,Legal and policy,Rule of law,État de droit,Estado de direito,Draft,Draft,,"Constitution, preamble",,,,,1
+MTR-0049,Legal and policy,Human rights,Droits de l’homme,Direitos humanos,Draft,Draft,Check Forum preference for droits humains.,"Constitution, Article 6",,,,,1
+MTR-0050,Legal and policy,Gender equality,Égalité des genres,Igualdade de género,Draft,Draft,,"Constitution, Article 6",,,,,1
+MTR-0051,Legal and policy,Oversight,Contrôle,Fiscalização,Draft,Draft,Context dependent; parliamentary oversight differs from general supervision.,"PIF, Model Law on Prison Oversight",,,,,1
+MTR-0052,Legal and policy,Prison oversight,Contrôle des établissements pénitentiaires,Fiscalização dos estabelecimentos prisionais,Draft,Draft,Verify against approved Model Law title.,"PIF, Model Law on Prison Oversight",,,,,1
+MTR-0053,Finance and procurement,Procurement,Passation de marchés,Contratação,Draft,Draft,Context dependent: acquisition vs contracting.,"Accounting Manual, Chapter 9",,,,,1
+MTR-0054,Finance and procurement,Approved supplier,Fournisseur agréé,Fornecedor aprovado,Draft,Draft,,"Accounting Manual, 9.1.1",,,,,1
+MTR-0055,Finance and procurement,Request for quotation,Demande de devis,Pedido de cotação,Draft,Draft,,Proposed operational term,,,,,1
+MTR-0056,Finance and procurement,Purchase order,Bon de commande,Ordem de compra,Draft,Draft,,"Accounting Manual, Chapter 10",,,,,1
+MTR-0057,Finance and procurement,Contract,Contrat,Contrato,Draft,Draft,,"Accounting Manual, Chapter 10",,,,,1
+MTR-0058,Finance and procurement,Framework agreement,Accord-cadre,Acordo-quadro,Draft,Draft,,"Sida Procurement Provisions, section 7.1",,,,,1
+MTR-0059,Finance and procurement,Conflict of interest,Conflit d’intérêts,Conflito de interesses,Draft,Draft,,"PIF, section 9",,,,,1
+MTR-0060,Finance and procurement,Budget line,Ligne budgétaire,Rubrica orçamental,Draft,Draft,,"PIF, section 5",,,,,1
+MTR-0061,Finance and procurement,Invoice,Facture,Factura,Draft,Draft,Confirm orthographic convention.,"Accounting Manual, Chapter 10",,,,,1
+MTR-0062,Finance and procurement,Financial year,Exercice financier,Exercício financeiro,Draft,Draft,,"Constitution, Article 25",,,,,1
+MTR-0063,Finance and procurement,External audit,Audit externe,Auditoria externa,Draft,Draft,,"Constitution, Article 29",,,,,1
+MTR-0064,Finance and procurement,Terms of reference,Termes de référence,Termos de referência,Draft,Draft,,"Sida Procurement Provisions, section 2.2",,,,,1
+MTR-0065,Finance and procurement,Competitive tender,Appel d’offres concurrentiel,Concurso competitivo,Draft,Draft,,"Accounting Manual, section 9.1.2",,,,,1
+MTR-0066,Programmes and language services,Programme Implementation Request,Demande de mise en œuvre du programme,Pedido de implementação do programa,Draft,Draft,Verify official PIF form title.,"PIF, heading",,,,,1
+MTR-0067,Programmes and language services,Programme Officer,Chargé de programme,Oficial de Programa,Draft,Draft,,"PIF, section 1",,,,,1
+MTR-0068,Programmes and language services,Monitoring and evaluation,Suivi et évaluation,Monitoria e avaliação,Draft,Draft,,"Constitution, Article 1",,,,,1
+MTR-0069,Programmes and language services,Translation,Traduction,Tradução,Draft,Draft,,"Rules of Procedure, Rule 22(2)(m)",,,,,1
+MTR-0070,Programmes and language services,Simultaneous interpretation,Interprétation simultanée,Interpretação simultânea,Draft,Draft,,"Rules of Procedure, Rule 22(2)(l)",,,,,1
+MTR-0071,Programmes and language services,Proofreading,Relecture,Revisão de provas,Draft,Draft,Distinguish proofreading from bilingual revision.,Proposed operational term,,,,,1
+MTR-0072,Programmes and language services,Translation memory,Mémoire de traduction,Memória de tradução,Draft,Draft,,Proposed Nexus term,,,,,1
+MTR-0073,Programmes and language services,Source document,Document source,Documento de origem,Draft,Draft,,Proposed Nexus term,,,,,1
+MTR-0074,Programmes and language services,Target language,Langue cible,Língua de destino,Draft,Draft,,Proposed Nexus term,,,,,1
+MTR-0075,Programmes and language services,Quality assurance,Assurance qualité,Garantia da qualidade,Draft,Draft,,Proposed Nexus term,,,,,1
+MTR-0076,Programmes and language services,Word count,Nombre de mots,Contagem de palavras,Draft,Draft,,"PIF, section 5",,,,,1
+MTR-0077,Programmes and language services,Delivery deadline,Date limite de livraison,Prazo de entrega,Draft,Draft,,Proposed Nexus term,,,,,1
+MTR-0078,Programmes and language services,Confidentiality,Confidentialité,Confidencialidade,Draft,Draft,,"Administrative Rules, section 5.1.6",,,,,1
+MTR-0079,Programmes and language services,Translator,Traducteur,Tradutor,Draft,Draft,Adapt gender as appropriate.,Proposed Nexus term,,,,,1
+MTR-0080,Programmes and language services,Interpreter,Interprète,Intérprete,Draft,Draft,,"PIF, section 4.6",,,,,1

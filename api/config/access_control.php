@@ -26,6 +26,16 @@ return [
         'api/v1/procurement/suppliers/verify-email',
     ],
     'endpoint_fallback_permission_rules' => [
+        // Master Translation Register — coarse gate; controllers enforce the exact permission.
+        ['pattern' => 'api/v1/language*', 'permissions' => [
+            'READ' => ['language.term.view', 'language.term.view_working', 'language.term.export',
+                'language.settings.view', 'language.settings.manage'],
+            'WRITE' => [
+                'language.term.propose', 'language.term.manage', 'language.term.import',
+                'language.term.review.en', 'language.term.review.fr', 'language.term.review.pt',
+                'language.term.publish_release', 'language.settings.manage',
+            ],
+        ]],
         ['pattern' => 'api/v1/admin/access-requests*', 'permissions' => [
             'READ' => ['admin.access.requests.manage', 'users.view'],
             'WRITE' => ['admin.roles.approve', 'users.edit'],
@@ -1315,6 +1325,12 @@ return [
         'programme.sg_approval',
         'programme.activity_authorise',
         'programme.funds_procurement_rates.authorise',
+        // Translation PRD §2: ICT admins gain no language authority here; system admins and
+        // auditors are refused in App\Modules\Language\Support\LanguageAuthority.
+        'language.term.review',
+        'language.term.publish_release',
+        // Designating reviewers and approving language policy is a business decision too.
+        'language.settings.manage',
     ],
 
     'ict_platform_admin_roles' => [

@@ -34,4 +34,5 @@ export const PROCUREMENT_HUB_CARDS: HubCard[] = [
   { href: "/procurement/settings", title: "Settings", purpose: "Thresholds, PO templates, and numbering.", icon: "settings", section: "tools" },
   { href: "/procurement/settings/po-templates", title: "PO templates", purpose: "Millimetre purchase order layouts.", icon: "design_services", section: "tools" },
   { href: "/procurement/settings/numbering", title: "PO numbering", purpose: "Consecutive S ##### references.", icon: "pin", section: "tools" },
+  { href: "/procurement/translation/settings", title: "language.settings.title", purpose: "language.settings.hubPurpose", icon: "translate", section: "tools" },
 ];

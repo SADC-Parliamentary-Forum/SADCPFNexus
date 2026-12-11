@@ -32,5 +32,6 @@
         <env name="PROCUREMENT_OCR_DRIVER" value="unconfigured" force="true"/>
         <!-- Dedicated captcha tests turn this on. Browser login/register still covered there. -->
         <env name="CAPTCHA_ENABLED" value="false"/>
+        <env name="LANGUAGE_SERVICES_ENABLED" value="true"/>
     </php>
 </phpunit>
