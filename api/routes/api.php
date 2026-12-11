@@ -1157,6 +1157,9 @@ Route::prefix('v1')->group(function () {
 
         require __DIR__.'/api/correspondence.php';
 
+        // Translation & Institutional Language Services — Master Translation Register
+        require __DIR__.'/api/language.php';
+
         // Support tickets
         Route::get('support/tickets', [\App\Http\Controllers\Api\V1\Support\SupportTicketController::class, 'index']);
         Route::post('support/tickets', [\App\Http\Controllers\Api\V1\Support\SupportTicketController::class, 'store']);

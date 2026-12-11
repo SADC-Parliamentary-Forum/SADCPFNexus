@@ -10953,3 +10953,104 @@ export const lifecycleApi = {
     api.get<{ data: Array<Record<string, unknown>> }>("/lifecycle/templates", { params }),
   publishTemplate: (id: number) => api.post(`/lifecycle/templates/${id}/publish`),
 };
+
+// ── Translation Services settings (/language/settings) ──────────────────────
+export type LanguageServiceSettings = {
+  workshop_status: "provisional" | "ratified";
+  procurement_policy_profile_id: number | null;
+  internal_capacity_word_limit: number | null;
+  approval_workflows: { request: number | null; external_procurement: number | null; invoice: number | null };
+  invoice_variance_tolerance_percent: number;
+  independent_qa_required: boolean;
+  default_turnaround_working_days: number;
+  require_import_rehearsal: boolean;
+  supplier_mfa_required: boolean;
+};
+
+export type LanguageServicePolicyVersion = {
+  id: number;
+  version: number;
+  status: "draft" | "approved" | "discarded";
+  effective_from: string;
+  settings: LanguageServiceSettings;
+  policy_reference: string | null;
+  notes: string | null;
+  created_by: number;
+  approved_by: number | null;
+  approved_at: string | null;
+  discarded_at: string | null;
+  created_at: string | null;
+};
+
+export type LanguageRoleAssignment = {
+  id: number;
+  user: { id: number; name: string; email: string } | null;
+  role: "reviewer" | "release_authority";
+  language: string | null;
+  starts_on: string;
+  ends_on: string | null;
+  reason: string;
+  policy_reference: string | null;
+  status: "pending" | "active" | "rejected" | "revoked";
+  in_force: boolean;
+  assigned_by: number;
+  decided_by: number | null;
+  decided_at: string | null;
+  decision_reason: string | null;
+  revoked_by: number | null;
+  revoked_at: string | null;
+  revoke_reason: string | null;
+};
+
+export type LanguageCurrentPolicy = {
+  policy: LanguageServicePolicyVersion | null;
+  source: "policy" | "defaults";
+  settings: LanguageServiceSettings;
+  procurement_profile: {
+    id: number;
+    key: string;
+    name: string;
+    direct_purchase_limit: number;
+    quotation_limit: number;
+    tender_threshold: number;
+    minimum_quotes_required: number;
+  } | null;
+  defaults: LanguageServiceSettings;
+};
+
+export type LanguagePolicyPayload = {
+  effective_from: string;
+  settings: LanguageServiceSettings;
+  policy_reference?: string | null;
+  notes?: string | null;
+};
+
+export const languageSettingsApi = {
+  current: () => api.get<{ data: LanguageCurrentPolicy }>("/language/settings/policy"),
+  policies: () => api.get<{ data: LanguageServicePolicyVersion[] }>("/language/settings/policies"),
+  createPolicy: (data: LanguagePolicyPayload) =>
+    api.post<{ data: LanguageServicePolicyVersion; message: string }>("/language/settings/policies", data),
+  updatePolicy: (id: number, data: LanguagePolicyPayload) =>
+    api.put<{ data: LanguageServicePolicyVersion; message: string }>(`/language/settings/policies/${id}`, data),
+  approvePolicy: (id: number) =>
+    api.post<{ data: LanguageServicePolicyVersion; message: string }>(`/language/settings/policies/${id}/approve`),
+  discardPolicy: (id: number) =>
+    api.post<{ data: LanguageServicePolicyVersion; message: string }>(`/language/settings/policies/${id}/discard`),
+  candidates: (search: string) =>
+    api.get<{ data: { id: number; name: string; email: string }[] }>("/language/settings/candidates", { params: { search } }),
+  assignments: (params?: { status?: string; role?: string; language?: string }) =>
+    api.get<{ data: LanguageRoleAssignment[] }>("/language/settings/assignments", { params }),
+  propose: (data: {
+    user_id: number;
+    role: "reviewer" | "release_authority";
+    language?: string | null;
+    starts_on: string;
+    ends_on?: string | null;
+    reason: string;
+    policy_reference?: string | null;
+  }) => api.post<{ data: LanguageRoleAssignment; message: string }>("/language/settings/assignments", data),
+  decide: (id: number, decision: "confirm" | "reject", reason?: string) =>
+    api.post<{ data: LanguageRoleAssignment; message: string }>(`/language/settings/assignments/${id}/decision`, { decision, reason }),
+  revoke: (id: number, reason: string) =>
+    api.post<{ data: LanguageRoleAssignment; message: string }>(`/language/settings/assignments/${id}/revoke`, { reason }),
+};

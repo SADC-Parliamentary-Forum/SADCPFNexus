@@ -9,9 +9,10 @@ import * as pif from "./pif.ts";
 import * as mande from "./mande.ts";
 import * as finance from "./finance.ts";
 import * as assets from "./assets.ts";
+import * as language from "./language.ts";
 
 /** Per-module catalogs, split so each module's keys live beside its own list of screens. */
-export const catalogGroups = { procurement, admin, travel, people, settings, timesheets, pif, mande, finance, assets };
+export const catalogGroups = { procurement, admin, travel, people, settings, timesheets, pif, mande, finance, assets, language };
 
 const groups = Object.values(catalogGroups);
 
